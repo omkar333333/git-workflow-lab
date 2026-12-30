@@ -1,23 +1,29 @@
 # git-workflow-lab
 
-Hands-on lab combining **Machine Learning fundamentals** (notes + pure-Python scratch implementations) with clean **Git & GitHub engineering workflows**.
+Two cleanly separated learning tracks in one lightweight lab: **Git/GitHub workflow practice** and **pure-Python Machine Learning starter notes**.
 
 ## Contents
+
+### 1. Git & GitHub Workflow Track
 | File | Description |
 | :--- | :--- |
-| [`ml-notes.md`](./ml-notes.md) | Cheat sheet: learning paradigms, ML workflow, metrics, bias–variance tradeoff, and bridge to GenAI |
-| [`examples/ml_basics.py`](./examples/ml_basics.py) | Runnable stdlib-only train/test split, gradient-descent linear regression, MSE/RMSE, and classification metrics |
+| [`git-guide.md`](./git-guide.md) | Visual branch/merge diagram, command cheat sheet, merge-conflict walkthrough, PR checklist & exercises |
 
-## Run the ML Example
+### 2. Machine Learning Fundamentals Track
+| File | Description |
+| :--- | :--- |
+| [`ml-notes.md`](./ml-notes.md) | Concise ML notes: learning paradigms, workflow, metrics, bias–variance tradeoff, and bridge to GenAI |
+| [`examples/ml_basics.py`](./examples/ml_basics.py) | Runnable stdlib-only train/test split, gradient-descent linear regression, MSE/RMSE & classification metrics |
+
+## Quick Run
 ```bash
 python examples/ml_basics.py
 ```
 
-## Git & GitHub Workflows Practiced
-- **Issue tracking:** Opening, scoping, commenting, and closing issues cleanly.
-- **Feature branching:** Short-lived branches off `main`, deleted after merge.
-- **Pull requests:** Descriptive PRs, clean diffs, and tidy commit history.
-- **Commit hygiene:** Clear commit messages authored with a verified GitHub noreply email.
+## Related Repositories
+- [`MACHINE-LEARNING-PROJECTS`](https://github.com/omkar333333/MACHINE-LEARNING-PROJECTS) — Full supervised & unsupervised ML portfolio
+- [`genai-2027`](https://github.com/omkar333333/genai-2027) — 6-month Generative AI Engineer roadmap
+- [`rag-from-scratch`](https://github.com/omkar333333/rag-from-scratch) — Pure-Python RAG pipeline & 6-step notebooks
 
-## Related Repository
-- [`genai-2027`](https://github.com/omkar333333/genai-2027) — Full 6-month Generative AI Engineer roadmap (day-by-day Python notebooks, math/embeddings, EDA, and prompt engineering).
+## License
+Licensed under the [MIT License](./LICENSE).
